@@ -1,8 +1,7 @@
 {
   "name": "ds-mate",
   "owner": {
-    "name": "DS-Mate, Inc.",
-    "email": "support@ds-mate.com"
+    "name": "DS-Mate, Inc."
   },
   "metadata": {
     "description": "DS-Mate's plugins for Claude Code."
