@@ -24,4 +24,5 @@ To disconnect, go to DS-Mate, Settings, Connected apps.
 - DS-Mate's hosted MCP server, with OAuth sign-in.
 - The `dsmate-store-check` skill, which tells Claude which DS-Mate tool answers which question.
 
-The tool reference, support and privacy policy are linked from this plugin's listing.
+Support, the privacy policy and the tool reference are on DS-Mate's website:
+its Contact, Privacy and AI tools pages.
