@@ -5,10 +5,10 @@
 Ask Claude about your DS-Mate dropshipping account: orders, stores, products, suppliers, unlinked variants, eBay buyer messages (on a plan with messaging), the dashboard summary and AliExpress product search. You choose what Claude may do when you sign in.
 
 At sign-in you choose "Read only" or "Read and make changes". Changes (importing a
-product, linking a store variant to a supplier variant) are listed only when DS-Mate
-has turned them on, and each is a preview that changes nothing, then a confirm.
-Paying for or placing supplier orders, deleting stores and sending buyer messages
-stay in the DS-Mate dashboard.
+product, linking a store variant to a supplier variant, replying to an eBay buyer
+or messaging one about an order) are listed only when DS-Mate has turned them on,
+and each is a preview that changes nothing, then a confirm. Paying for or placing
+supplier orders and deleting stores stay in the DS-Mate dashboard.
 
 ## What you need
 
