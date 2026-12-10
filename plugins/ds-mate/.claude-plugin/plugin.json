@@ -4,7 +4,6 @@
   "description": "Ask Claude about your DS-Mate dropshipping account: orders, stores, products, suppliers, unlinked variants, eBay buyer messages (on a plan with messaging), the dashboard summary and AliExpress product search. You choose what Claude may do when you sign in.",
   "author": {
     "name": "DS-Mate, Inc.",
-    "email": "support@ds-mate.com",
     "url": "https://www.ds-mate.com"
   },
   "homepage": "https://www.ds-mate.com",
